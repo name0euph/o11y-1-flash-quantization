@@ -1,0 +1,16 @@
+/models/
+*.gguf
+*.safetensors
+*.part
+*.zip
+.cache/
+cache/
+logs/
+tmp/
+tools/
+source/
+gguf/
+.venv/
+.convert/
+.env
+__pycache__/
